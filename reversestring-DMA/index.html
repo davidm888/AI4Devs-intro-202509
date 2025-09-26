@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reverse String</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input[type="text"] {
+            padding: 8px;
+            font-size: 16px;
+        }
+        button {
+            padding: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        #result {
+            margin-top: 10px;
+            font-weight: bold;
+            min-height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Reverse String</h1>
+    <div class="container">
+        <input type="text" id="inputText" placeholder="enter the text to reverse" />
+        <button id="reverseBtn">
+            Reverse
+            <span style="font-size: 1.2em;">🔄</span>
+        </button>
+        <div id="result"></div>
+        <button id="copyBtn">
+            Copy
+            <span style="font-size: 1.2em;">📋</span>
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
